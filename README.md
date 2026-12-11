@@ -59,8 +59,14 @@ about period authenticity.
 
 ## Also building
 
-- **[rgwnd](https://rgwnd.app)**: Wind-optimized cycling route planning for the Belgian
-  knooppuntennetwerk. Built for the rider who treats headwind as a variable, not a surprise.
+- **[rgwnd](https://github.com/DDecoene/rgwnd)**: Wind-optimized cycling route planning for the
+  Belgian knooppuntennetwerk. Rust backend, SvelteKit front end. Built for the rider who treats
+  headwind as a variable, not a surprise.
+
+## Earlier
+
+- **[OffiPOS](https://github.com/DDecoene/OffiPOS-Stable)**: point-of-sale software I wrote for a
+  business I ran. Used there every day, and sold to other shops.
 
 ## How I work
 
@@ -68,14 +74,14 @@ Self-hosted on Hetzner. Docker Compose, Caddy, Tailscale. I assemble existing to
 over building new ones when that's the honest answer. I have a bias toward shipping
 things that work over announcing things that might.
 
-18 years of Microsoft Dynamics NAV/Business Central in a past life. Still useful.
+18 years of Microsoft Dynamics NAV/Business Central in a past life: analysis,
+implementation, go-lives. Still useful wherever a webshop or portal has to talk to an ERP.
 Not the whole story.
 
 ## Outside the terminal
 
 Daily 30km on a non-electric bike. Working toward building custom steel bicycle frames:
-fillet brazing, laser-cut dropouts, the whole thing. Somewhere between hobby and
-slow-burn second career.
+fillet brazing, laser-cut dropouts, the whole thing.
 
 Also: Latin (Familia Romana), algorithmic music (Strudel/TidalCycles, dark warehouse
 techno), and a philosophy paper that keeps getting longer.
